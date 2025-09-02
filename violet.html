@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous"
+  />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <title>Violet Online Store</title>
+</head>
+ <style>
+     .img-fluid{
+        padding-left: 20px;
+     }
+
+        
+        .nav-link:hover {
+            color: white !important;
+            
+        }
+    
+         .auth-register:hover {
+            color: white !important;
+        }
+        
+        .auth-signin:hover {
+            color: black !important;
+        }
+          .hero-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-family: 'Montserrat', sans-serif;
+          
+          }
+            
+          .display-1{
+            font-size: 96px;
+
+          }
+       #third {
+  margin-top: -345px;
+}
+@media (max-width: 768px) {
+  #third {
+    margin-top: -10px;
+  }
+}
+  .heading1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    font-size: 70px;
+  }
+
+
+  .card {
+            transition: transform 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        .card-img-top {
+            height: 300px;
+            object-fit: cover;
+        }
+        .badge-custom {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            z-index: 10;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+        }
+        .section-title {
+            margin-bottom: 50px;
+            text-align: center;
+        }
+         
+        
+    .lookbook-section {
+      background:  rgb(160, 134, 93);
+      min-height: 100vh;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .lookbook-image img {
+      height: 80vh;
+      object-fit: cover;
+    }
+
+    .carousel-indicators button {
+      width: 30px;
+      height: 4px;
+      border-radius: 2px;
+      background-color: rgba(255, 255, 255, 0.5);
+      border: none;
+      margin: 0 5px;
+    }
+
+    .carousel-indicators button.active {
+      background-color: white;
+    }
+
+
+    body {
+            background-color: #333;
+            color: #888;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .footer {
+            background-color: rgb(160, 134, 93);
+            color: #000000;
+            padding: 50px 0 60px 0;
+        }
+
+        .newsletter-section {
+            margin-bottom: 80px;
+        }
+
+        .newsletter-wrapper {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            max-width: 650px;
+        }
+
+        .newsletter-section .email-input {
+            background-color: transparent;
+            border: 1px solid #000000;
+            border-radius: 50px;
+            padding: 18px 30px;
+            padding-right: 200px;
+            color: #000000;
+            font-size: 15px;
+            width: 100%;
+            outline: none;
+            font-style: italic;
+        }
+
+        .newsletter-section .email-input::placeholder {
+            color: #000000;
+            font-style: italic;
+        }
+
+        .newsletter-section .email-input:focus {
+            background-color: transparent;
+            border-color: #000000;
+            box-shadow: none;
+            color: #000000;
+        }
+
+        .newsletter-section .subscribe-btn {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #73868d;
+            color: #fff9f9;
+            border: none;
+            border-radius: 50px;
+            padding: 14px 25px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .newsletter-section .subscribe-btn:hover {
+            background-color: #c5c5c5;
+            color: #333;
+        }
+
+        .footer-columns {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 80px;
+        }
+
+        .footer-column {
+            flex: 1;
+        }
+
+        .footer-column h3 {
+          
+            color: #000000;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 35px;
+            letter-spacing: 0.3px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 18px;
+        }
+
+        .footer-column ul li a {
+            color: #000000;
+            text-decoration: none;
+            font-size: 15px;
+            line-height: 1.4;
+            transition: color 0.3s ease;
+            font-weight: 400;
+        }
+
+        .footer-column ul li a:hover {
+            color: #000000;
+        }
+
+        @media (max-width: 992px) {
+            .footer-columns {
+                flex-wrap: wrap;
+                gap: 50px;
+            }
+            
+            .footer-column {
+                flex: 0 0 48%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .newsletter-section .email-input {
+                padding-right: 160px;
+            }
+            
+            .newsletter-section .subscribe-btn {
+                font-size: 11px;
+                padding: 12px 18px;
+            }
+            
+            .newsletter-wrapper {
+                max-width: 100%;
+            }
+            
+            .footer-columns {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .footer-column {
+                flex: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .newsletter-section .email-input {
+                padding-right: 140px;
+                font-size: 14px;
+            }
+            
+            .newsletter-section .subscribe-btn {
+                font-size: 10px;
+                padding: 10px 15px;
+            }
+        }
+  </style>
+
+       
+    
+    
+  
+    
+ 
+<body style="background-color: rgb(160, 134, 93);">  
+
+  <div class="main w-90">
+     <nav class="navbar navbar-expand-lg navbar-dark " style="background-color: rgb(160, 134, 93) ;">
+        <div class="container">
+            <!-- Brand -->
+            <a class="navbar-brand fw-bold" href="#">
+               <img src="logo.png" alt="img" class="img-fluid">
+            </a>
+
+            <!-- Responsive toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-5">
+                    <li class="nav-item">
+                        <a class="nav-link active" style="color: black "  href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" style="color: black"  href="#">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" style="color: black"  href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" style="color: black"  href="#">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" style="color: black"  href="#">Contact</a>
+                    </li>
+                </ul>
+                
+                      <div class="d-flex">
+                    <a href="#" class="text-decoration-none text-dark fw-bold me-2 auth-register">Register</a>
+                    <span class="text-dark">/</span>
+                    <a href="#" class="text-decoration-none text-light ms-2 fw-bold auth-signin">Sign In</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+<div class="position-relative" style="height: 100vh;">
+  <img src="clothes2.jpg" style="object-fit: cover; width: 100%; height: 100%; position: absolute; top: 0; left: 0;">
+
+
+  <div class="hero-overlay text-center text-white position-absolute top-50 start-50 translate-middle">
+     <h1 class="fw-bold lh-1 display-1 display-md-1 display-sm-2">2025</h1>
+    <h1 class="lh-1 display-1 display-md-1 display-sm-4 gap-5">Lookbook.</h1>
+    <a href="#" class="btn btn-outline-light btn-lg rounded-pill mt-4 px-4 fs-5">SEE MORE</a>
+  </div>
+</div>
+
+
+
+<section class="py-5" style=  "background-color:  rgb(160, 134, 93) " >
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <img src="f-delivery.png.webp" alt="Free Shipping" class="mb-4" width="90">
+        <h5 class="fw-bold  text-dark">Free Shipping</h5>
+       
+      </div>
+      <div class="col-md-4 mb-4">
+        <img src="coin.png.webp" alt="Money Back" class="mb-3" width="60">
+        <h5 class="fw-bold text-dark">100% Money Back</h5>
+      
+      </div>
+      <div class="col-md-4 mb-4">
+        <img src="chat.png.webp" alt="Online Support" class="mb-3" width="60">
+        <h5 class="fw-bold text-dark">Online Support 24/7</h5>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Top Panel: Jewelry -->
+
+     <h1 class="section-title display-2 fw-bold text-dark">Our Collection</h1>
+          <hr style="color: rgb(49, 30, 5); width: 72%; height: 3px; margin-left: 12%; margin-top: -10px;">
+
+      <div class="col-md-6">
+        <div class="fashion-card position-relative ">
+          <img src="chair.jpg"  class="img-fluid w-100 rounded" alt="img">
+          
+        </div>
+      </div>
+
+       <div class="col-md-6">
+        <div class="fashion-card position-relative">
+          <img src="model.jpg"  class="img-fluid w-100 rounded" alt="img">
+          
+        </div>
+      </div>
+
+      <!-- Bottom Panel: Footwear -->
+      <!-- <div class="col-md-6 mt-n4" id="third">
+        <div class="fashion-card position-relative ">
+          <img src="closet2.jpg" class="img-fluid w-100 rounded" alt="Footwear">
+          <div class="fashion-overlay text-white text-center">
+           
+          </div>
+        </div>
+      </div> -->
+    </div>
+  </div>
+</section>
+         <h1 class="section-title display-2 fw-bold text-dark">Latest Product</h1>
+          <hr style="color: rgb(49, 30, 5); width: 72%; height: 3px; margin-left: 12%; margin-top: 60px;">
+
+         
+    <!-- Gallery Section -->
+    <section class="py-5 " style="background-color:  rgb(160, 134, 93);"  id="gallery">
+     
+        <div class="container">
+            <h2 class="section-title display-3 fw-bold text-dark">Featured Styles</h2>
+            
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-dark badge-custom">NEW</span>
+                        <img src="denim.jpg" class="card-img-top" alt="Denim Style">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Denim Collection</h5>
+                            <p class="card-text">Modern denim styles with contemporary cuts and premium fabric.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">Spring 2024</small>
+                                <button class="btn btn-outline-secondary fw-bold btn-sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-danger badge-custom">SALE</span>
+                        <img src="summer.jpg" class="card-img-top" alt="Summer Dress">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Summer Dresses</h5>
+                            <p class="card-text">Bright and vibrant summer collection with floral patterns and lightweight fabrics.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">Summer 2024</small>
+                                <button class="btn btn-outline-secondary fw-bold btn-sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-dark badge-custom">NEW</span>
+                        <img src="ice.jpg" class="card-img-top" alt="Business Casual">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Business Casual</h5>
+                            <p class="card-text">Professional attire that combines comfort with sophisticated styling.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">All Season</small>
+                                <button class="btn btn-outline-secondary fw-bold btn-sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-success badge-custom">POPULAR</span>
+                        <img src="casual.jpg" class="card-img-top" alt="Casual Wear">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Casual Comfort</h5>
+                            <p class="card-text">Relaxed styles perfect for everyday wear with maximum comfort and style.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">Everyday</small>
+                                <button class="btn btn-outline-secondary fw-bold btn-sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <section class="lookbook-section">
+  <div id="lookbookCarousel" class="carousel slide vh-100" data-bs-ride="carousel" data-bs-interval="4000">
+    
+    <!-- Carousel Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#lookbookCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#lookbookCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#lookbookCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner h-100">
+      
+      <!-- Slide 1 -->
+      <div class="carousel-item active h-100">
+        <div class="container-fluid h-100">
+          <div class="row h-100 align-items-center">
+            
+            <!-- Left Text Column -->
+            <div class="col-lg-6 col-md-6 col-12 ps-lg-5">
+              <div class="ps-lg-5">
+                <h1 class="display-1 fw-bold mb-0 text-dark" style="font-size: 8rem;">2023</h1>
+                <h2 class="display-3 fw-bold mb-4 text-dark">#lookbook</h2>
+              </div>
+            </div>
+            
+            <!-- Right Image Column -->
+            <div class="col-lg-6 col-md-6 col-12 position-relative">
+              <div class="lookbook-image">
+                <img src="fashion.jpg" 
+                     alt="Fashion Model 1" class="img-fluid w-100">
+              </div>
+              <!-- Overlaid Title -->
+              <div class="position-absolute bottom-0 start-0 ps-4 pb-4">
+                <h3 class="display-2 fw-bold text-white text-uppercase" style="margin-left: 25px;">fashion</h3>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item h-100">
+        <div class="container-fluid h-100">
+          <div class="row h-100 align-items-center">
+            
+            <!-- Left Text Column -->
+            <div class="col-lg-6 col-md-6 col-12 ps-lg-5">
+              <div class="ps-lg-5">
+                <h1 class="display-1 fw-bold mb-0 text-dark" style="font-size: 8rem;">2024</h1>
+                <h2 class="display-3 fw-bold mb-4 text-dark">#style</h2>
+              </div>
+            </div>
+            
+            <!-- Right Image Column -->
+            <div class="col-lg-6 col-md-6 col-12 position-relative">
+              <div class="lookbook-image">
+                <img src="elegance.jpg" 
+                     alt="Fashion Model 2" class="img-fluid w-100">
+              </div>
+              <!-- Overlaid Title -->
+              <div class="position-absolute bottom-0 start-0 ps-4 pb-4">
+                <h3 class="display-2 fw-bold  text-white text-uppercase" style="margin-left: 25px;">elegance</h3>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item h-100">
+        <div class="container-fluid h-100">
+          <div class="row h-100 align-items-center">
+            
+            <!-- Left Text Column -->
+            <div class="col-lg-6 col-md-6 col-12 ps-lg-5">
+              <div class="ps-lg-5">
+                <h1 class="display-1 fw-bold mb-0 text-dark" style="font-size: 8rem;">2025</h1>
+                <h2 class="display-3 fw-bold mb-4 text-dark">#trends</h2>
+              </div>
+            </div>
+            
+            <!-- Right Image Column -->
+            <div class="col-lg-6 col-md-6 col-12 position-relative">
+              <div class="lookbook-image">
+                <img src="modern.jpg" 
+                     alt="Fashion Model 3" class="img-fluid w-100">
+              </div>
+              <!-- Overlaid Title -->
+              <div class="position-absolute bottom-0 start-0 ps-4 pb-4">
+                <h3 class="display-2 fw-bold text-white text-uppercase" style="margin-left: 25px;">modern</h3>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#lookbookCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#lookbookCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    
+  </div>
+</section><br><br>
+
+<hr style="color: rgb(49, 30, 5)";>
+    <!-- footer -->
+
+     <footer class="footer">
+        <div class="container">
+            <!-- Newsletter Section -->
+            <div class="newsletter-section d-flex justify-content-center align-items-center">
+                <div class="newsletter-wrapper">
+                    <input type="email" class="email-input" placeholder="Your email address">
+                    <button class="subscribe-btn">Subscribe to our newsletter</button>
+                </div>
+            </div>
+
+            <!-- Footer Links -->
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>About us</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#">Search</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">2019 Lookbook</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#">Free Shipping</a></li>
+                        <li><a href="#">Free Returns</a></li>
+                        <li><a href="#">Our Franchising</a></li>
+                        <li><a href="#">Terms and conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Information</h3>
+                    <ul>
+                        <li><a href="#">Payment methods</a></li>
+                        <li><a href="#">Times and shipping costs</a></li>
+                        <li><a href="#">Product Returns</a></li>
+                        <li><a href="#">Shipping methods</a></li>
+                        <li><a href="#">Conformity of the products</a></li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </div>
+       
+    </footer>
+
+
+
+
+  
+
+
+
+
+
+
+
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"
+  ></script>
+</body>
+</html>
